@@ -2,11 +2,6 @@
 **/.ipynb_checkpoints/
 *.pyc
 __pycache__/
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
-.ipython/
-.jupyter/
 logs/
 *.log
 .DS_Store
